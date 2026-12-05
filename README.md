@@ -55,4 +55,8 @@ git branch --show-current
 
 # switch to another one
 git remote set-url origin your_traget_url
+
+# pull
+git switch main
+git pull --ff-only origin main
 ```
