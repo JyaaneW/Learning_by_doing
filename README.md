@@ -1,4 +1,8 @@
 Learning by doing
+
+# <span style="color: red;">Markdown 语法模板</span>
+# 一级标题       <!-- 文章大标题，通常只用一次 -->
+
 ```bash
 gh auth login
 gh repo create my-project --public
