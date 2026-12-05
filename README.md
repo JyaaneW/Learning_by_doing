@@ -57,6 +57,7 @@ git branch --show-current
 git remote set-url origin your_traget_url
 
 # pull
+cd your_target_dir
 git switch main
 git pull --ff-only origin main
 ```
