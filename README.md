@@ -1,6 +1,10 @@
 # Learning by doing
 
 ## Create a repository, pull, and push.
+
+> [!TIP]
+> Create a repository, pull, and push.
+
 ```bash
 # update the package list and install github CLI 
 sudo apt update
