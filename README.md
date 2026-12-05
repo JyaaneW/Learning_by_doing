@@ -4,7 +4,7 @@
   <img src="assets/op.jpg" alt="HeliosK logo" width="880">
 </p>
 
-## Create a repository, pull, and push.
+## Create a repository and push
 
 ```bash
 # update the package list and install github CLI 
@@ -44,4 +44,15 @@ git push
 git add README.md
 git commit -m "your commit description"
 git push
+```
+
+## Pull
+
+```bash
+# check the remote repository urls
+git remote -v
+git branch --show-current
+
+# switch to another one
+git remote set-url origin your_traget_url
 ```
