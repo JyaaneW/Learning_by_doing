@@ -1,10 +1,10 @@
 # Learning by doing
 
-## Create a repository, pull, and push.
-
 <p align="center">
   <img src="assets/op.jpg" alt="HeliosK logo" width="880">
 </p>
+
+## Create a repository, pull, and push.
 
 ```bash
 # update the package list and install github CLI 
