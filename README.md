@@ -1,19 +1,42 @@
 # Learning by doing
 
+## Create a repository, pull, and push.
 ```bash
-gh auth login
-gh repo create my-project --public
+# update the package list and install github CLI 
 sudo apt update
 sudo apt install gh
 
-git init
-git add README.md
-git commit -m "first commit"
+# login
+gh auth login
 
+# create a repository om github
+gh repo create your-project-name --public
+
+# initialize a Git repository in the current directory
+git init
+
+# stage README.md
+git add README.md
+
+# create the commit
+git commit -m "your commit description"
+
+# name the branch 
 git branch -M main
 
-git remote add origin 你复制的仓库地址
+# Add the GitHub repository as a remote named origin
+# Replace YOUR_HTTPS_URL with the actual repository URL
+git remote add origin YOUR_HTTPS_URL
+git remote set-url origin 你复制的HTTPS地址
+
+# Push main to GitHub and set its upstream branch
 git push -u origin main
 
-git remote set-url origin 你复制的HTTPS地址
+# Push subsequent local commits to GitHub
+git push
+
+# later
+git add README.md
+git commit -m "your commit description"
+git push
 ```
