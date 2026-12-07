@@ -61,3 +61,13 @@ cd your_target_dir
 git switch main
 git pull --ff-only origin main
 ```
+
+## Compare difference
+
+```bash
+# tracked files
+git diff 768e45b --stat
+
+# untracked files
+git status --short --untracked-files=all
+```
