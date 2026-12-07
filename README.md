@@ -32,7 +32,7 @@ git branch -M main
 # Add the GitHub repository as a remote named origin
 # Replace YOUR_HTTPS_URL with the actual repository URL
 git remote add origin YOUR_HTTPS_URL
-git remote set-url origin 你复制的HTTPS地址
+git remote set-url origin your_target_url
 
 # Push main to GitHub and set its upstream branch
 git push -u origin main
