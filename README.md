@@ -62,6 +62,20 @@ git switch main
 git pull --ff-only origin main
 ```
 
+## PR
+```bash
+git switch -c feature/your_PR_name
+git status
+git add CMakeLists.txt README.md src/laser src/physics src/case src/io src/run test/laser examples docs
+git diff --cached --stat
+git commit -m "your description"
+git fetch origin
+git rebase origin/main
+git push -u origin feature/your_PR_name
+```
+Create a PR on GitHub
+Open the repository, then go to Pull requests → New pull request.
+
 ## Compare difference
 
 ```bash
