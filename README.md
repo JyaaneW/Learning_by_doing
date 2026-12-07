@@ -81,7 +81,7 @@ Open the repository, then go to `Pull requests` → `New pull request`.
 
 ```bash
 # tracked files
-git diff 768e45b --stat
+git diff commit_hash --stat
 
 # untracked files
 git status --short --untracked-files=all
