@@ -75,7 +75,7 @@ git push -u origin feature/your_PR_name
 ```
 Then create a PR on GitHub.
 
-Open the repository, then go to Pull requests → New pull request.
+Open the repository, then go to `Pull requests` → `New pull request`.
 
 ## Compare difference
 
