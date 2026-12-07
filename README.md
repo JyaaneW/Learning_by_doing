@@ -73,7 +73,7 @@ git fetch origin
 git rebase origin/main
 git push -u origin feature/your_PR_name
 ```
-Create a PR on GitHub
+Then create a PR on GitHub.
 
 Open the repository, then go to Pull requests → New pull request.
 
