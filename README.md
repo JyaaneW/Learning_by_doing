@@ -89,7 +89,7 @@ git diff commit_hash --stat
 git status --short --untracked-files=all
 ```
 
-# Ptr
+## Ptr
 
 ```bash
 # 类型别名声明
