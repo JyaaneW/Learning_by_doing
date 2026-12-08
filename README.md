@@ -4,7 +4,9 @@
   <img src="assets/op.jpg" alt="HeliosK logo" width="880">
 </p>
 
-## Create a repository and push
+## Git
+
+### Create a repository and push
 
 ```bash
 # update the package list and install github CLI 
@@ -46,7 +48,7 @@ git commit -m "your commit description"
 git push
 ```
 
-## Pull
+### Pull
 
 ```bash
 # check the remote repository urls
@@ -62,7 +64,7 @@ git switch main
 git pull --ff-only origin main
 ```
 
-## PR
+### PR
 ```bash
 git switch -c feature/your_PR_name
 git status
@@ -77,7 +79,7 @@ Then create a PR on GitHub.
 
 Open the repository, then go to `Pull requests` → `New pull request`.
 
-## Compare difference
+### Compare difference
 
 ```bash
 # tracked files
@@ -85,4 +87,17 @@ git diff commit_hash --stat
 
 # untracked files
 git status --short --untracked-files=all
+```
+
+# Ptr
+
+```bash
+# 类型别名声明
+using Scene = ibm::GeometryScene<Dim, MemorySpace>;
+# 创建智能指针，GeometryScene<Dim>>为指定的类型，Dim在编译时指定，scene指向这个类型的几何场景对象，()表示没有传入参数，后续可操作智能指针添加对象
+auto scene = std::make_shared<GeometryScene<Dim>>();
+# 使用共享指针
+std::shared_ptr<ibm::GeometryScene<Dim, MemorySpace>> ibm_scene
+# 独占智能指针
+auto p = std::make_unique<int>(10);
 ```
