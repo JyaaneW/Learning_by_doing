@@ -105,5 +105,20 @@ auto p = std::make_unique<int>(10);
 ## PBS
 
 ```bash
+# 查询排队情况
+qstat -Q
+qstat -Qf batch
+qstat -r
+qstat -a
+# 提交作业
+qsub laser_2d.pbs
+# 查看作业运行情况
+qstat -u "$USER"
+# 查看日志文件
+cat heliosk_laser.log
+#同步结果文件
+rsync -avz \
+  sugon:~/HeliosK/output/ \
+  /mnt/hgfs/D/linux_windows/
 
 ```
