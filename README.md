@@ -120,5 +120,6 @@ cat heliosk_laser.log
 rsync -avz \
   sugon:~/HeliosK/output/ \
   /mnt/hgfs/D/linux_windows/
-
+# 取消作业
+qdel 166835.admin1
 ```
